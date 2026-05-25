@@ -1,0 +1,128 @@
+{
+  "appName": "ጤና አዳም ኤ አይ ",
+  "healthConnect": "ጤና አዳም ኤ አይ ",
+  "welcomeToAI": "እንኳን ወደ ጤና አዳም ኤ አይ  በደህና መጡ",
+  "typeMessage": "አዲስ ውይይት ለመጀመር መልእክት ይተይቡ",
+  "selectTopic": "መልእክት ይተይቡ ወይም ከሞጁሎች ርዕስ ይምረጡ",
+  "modules": "ሞጁሎች",
+  "emailAddress": "ኢሜይል አድራሻ",
+  "enterEmail": "ኢሜይል አድራሻዎን ያስገቡ",
+  "password": "የይለፍ ቃል",
+  "enterPassword": "የይለፍ ቃልዎን ያስገቡ",
+  "login": "ግባ",
+  "createAccount": "አካውንት ፍጠር",
+  "fullName": "ሙሉ ስም",
+  "enterFullName": "ሙሉ ስምዎን ያስገቡ",
+  "confirmPassword": "የይለፍ ቃል አረጋግጥ",
+  "confirmYourPassword": "የይለፍ ቃልዎን ያረጋግጡ",
+  "createPassword": "የይለፍ ቃል ይፍጠሩ (ቢያንስ 6 አሃዝ )",
+  "register": "ይመዝገቡ",
+  "alreadyHaveAccount": "አካውንት አለዎት? ይግቡ",
+  "copyright": "© 2026 ጤና አዳም ዲጂታል ሲስተም. መብቱ በሕግ የተጠበቀ ነው ።",
+  "preferences": "ምርጫዎች",
+  "support": "ድጋፍ",
+  "language": "ቋንቋ",
+  "helpAndSupport": "እርዳታ እና ድጋፍ",
+  "termsOfService": "የአገልግሎት ውሎች",
+  "logout": "ውጣ",
+  "appVersion": "የአፕ ስሪት",
+  "selectLanguage": "ቋንቋ ይምረጡ",
+  "englishLanguage": "እንግሊዝኛ",
+  "amharicLanguage": "አማርኛ",
+  "afaanOromooLanguage": "ኦሮምኛ",
+  "settings": "ቅንብሮች",
+  "close": "ዝጋ",
+  
+  "familyHealth": "የቤተሰብ ጤና",
+  "familyHealthDesc": "ጤናማ ቤተሰብ የበለጸገ ማህበረሰብ መሰረት ነው።",
+  "healthEducation": "የጤና ትምህርት",
+  "healthEducationDesc": "እውቀት ለተሻለ ነገ ።",
+  "hygieneSanitation": "ንጽህና እና ሳኒቴሽን ",
+  "hygieneSanitationDesc": "ንጽህና ጤናችንን የሚጠብቅ ዋስትና ነው።",
+  "diseasePrevention": "በሽታ መከላከል",
+  "diseasePreventionDesc": "መከላከል ከማከም ይሻላል።",
+  "packages": "ጥቅል",
+  "startChat": "ከእኔ ጋር መወያየት ጀምር",
+  "typeClinicalQuery": "ክሊኒካል ጥያቄ ይተይቡ...",
+  "newChat": "አዲስ ውይይት",
+  "noConversations": "እስካሁን ምንም ውይይቶች የሉም",
+  "startNewChat": "ለመጀመር አዲስ ውይይት ይጀምሩ",
+  "deleteConversation": "ውይይት ሰርዝ",
+  "deleteConfirm": "ይህን ውይይት መሰረዝ እንደሚፈልጉ እርግጠኛ ነዎት? ይህ ተግባር ሊመለስ አይችልም።",
+  "cancel": "ሰርዝ",
+  "delete": "ሰርዝ",
+  "conversationDeleted": "ውይይት በተሳካ ሁኔታ ተሰርዟል",
+  
+  "familyHealthPackages": "የቤተሰብ ጤና ጥቅል",
+  "healthEducationPackages": "የጤና ትምህርት ጥቅል",
+  "hygienePackages": "የንጽህና እና ሳኒቴሽን ጥቅል",
+  "diseasePackages": "የበሽታ መከላከያ ጥቅል",
+  
+  "maternalChildHealth": "የእናትና ህጻን ጤና",
+  "familyPlanning": "የቤተሰብ ምጣኔ",
+  "immunization": "ክትባት",
+  "nutritionGuidance": "የአመጋገብ መመሪያ",
+  "adolescentReproductiveHealth": "ጉርምስና እና ሥርዓተ ተዋልዶ ጤና",
+  
+  "healthCommunication": "የጤና መግባቢያ",
+  "diseaseAwareness": "የበሽታ ግንዛቤ",
+  "preventionStrategies": "የመከላከያ ስልቶች",
+  "communicationHealth": "የመግባቢያ ጤና",
+  "healthPromotion": "የጤና ማስተዋወቅ",
+  
+  "safeExcretaDisposal": "ደህንነቱ የተጠበቀ ፅዳጅ አወጋገድ",
+  "wasteManagement": "ቆሻሻ አያያዝ",
+  "waterSupplySafety": "የውሃ አቅርቦት ደህንነት",
+  "foodHygiene": "የምግብ ንጽህና",
+  "personalHygiene": "የግል ንጽህና",
+  
+  "hivAidsPrevention": "ኤችአይቪ/ኤድስ መከላከል",
+  "tuberculosisControl": "የቲቢ ቁጥጥር",
+  "malariaManagement": "የወባ ቁጥጥር",
+  "firstAidEmergency": "የመጀመሪያ እርዳታ እና ድንገተኛ",
+  "infectiousDiseases": "ተላላፊ በሽታዎች",
+  
+  "contactUs": "አግኙን",
+  "contactUsContent": "📧 ኢሜይል: support@tenaadam.com\n📍 አድራሻ: ጅማ , ኢትዮጵያ",
+  
+  "faq": "ተደጋግሞ የሚነሱ ጥያቄዎች",
+  "faqContent": "❓ አካውንት እንዴት መፍጠር እችላለሁ?\n   • በመግቢያ ማያ ገጽ ላይ \"አካውንት ፍጠር\" ን ጠቅ ያድርጉ\n   • ሙሉ ስምዎን, ኢሜይል እና የይለፍ ቃል ይሙሉ\n   • ለማጠናቀቅ ይመዝገቡ ን ጠቅ ያድርጉ\n\n❓ ከኤአይ ጋር ውይይት እንዴት መጀመር እችላለሁ?\n   • ከታችኛው ዳሰሳ ወደ ኤአይ ውይይት ይሂዱ\n   • የጤና ጥያቄዎን በመግቢያ መስክ ይተይቡ\n   • ምላሽ ለማግኘት ላክ ን ይጫኑ\n\n❓ የጤና ሞጁሎችን እንዴት መምረጥ እችላለሁ?\n   • ከታችኛው ዳሰሳ ወደ ሞጁሎች ይሂዱ\n   • በማንኛውም የሞጁል ካርድ ላይ ጠቅ ያድርጉ\n   • የበለጠ ለማወቅ ፓኬጅ ይምረጡ\n\n❓ ቋንቋ እንዴት መቀየር እችላለሁ?\n   • ወደ ቅንብሮች ይሂዱ\n   • የሚፈልጉትን ቋንቋ ይምረጡ\n   • መተግበሪያው በራስ ይዘምናል",
+  
+  "reportIssue": "ከተቸገሩ ሪፖርት ያድርጉ",
+  "reportIssueContent": "ማንኛውም የቴክኒክ ችግር ካጋጠመዎት:\n\n• የችግሩን ቅጽበታዊ ገጽ እይታ ይውሰዱ\n• ችግሩን በዝርዝር ይግለጹ\n• ወደ: support@tenaadam.com ይላኩ\n• ቡድናችን በ24 ሰዓታት ውስጥ ምላሽ ይሰጣል",
+  
+  "sendFeedback": "አስተያየት ይላኩ",
+  "sendFeedbackContent": "አስተያየትዎን እናደንቃለን! ጤና አዳም ኤ አይ ን ለማሻሻል ይርዱን:\n\n• በመተግበሪያው ያገኙትን ተሞክሮ ያካፍሉን\n• አዳዲስ ባህሪዎችን ወይም ማሻሻያዎችን ይጠቁሙ\n• ግራ የሚያጋቡ ይዘቶችን ወይም ስህተቶችን ሪፖርት ያድርጉ\n• ኢሜይል: feedback@tenaadam.com",
+  
+  "acceptanceOfTerms": "1. የውሎች ተቀባይነት",
+  "acceptanceOfTermsContent": "ጤና አዳም ኤ አይ ን በመጠቀም በእነዚህ የአገልግሎት ውሎች እንደሚታሰሩ ይስማማሉ. ከውሎቹ ከማንኛውም ክፍል የማይስማሙ ከሆነ አገልግሎቱን መጠቀም አይችሉም።",
+  
+  "medicalDisclaimer": "2. የሕክምና ማስጠንቀቂያ",
+  "medicalDisclaimerContent": "⚠️ አስፈላጊ: ጤና አዳም ኤ አይ ለትምህርታዊ ዓላማዎች ብቻ የጤና መረጃ ይሰጣል. ለሙያዊ የሕክምና ምክር፣ ምርመራ ወይም ህክምና ምትክ አይደለም። ስለ ማንኛውም የሕክምና ችግር ጥያቄ ካለዎት ሁልጊዜ የሐኪምዎን ወይም ሌላ ብቃት ያለው የጤና አቅራቢ ምክር ይጠይቁ።",
+  
+  "userResponsibilities": "3. የተጠቃሚ ኃላፊነቶች",
+  "userResponsibilitiesContent": "• ይህን አገልግሎት ለመጠቀም ቢያንስ 13 ዓመት መሆን አለብዎት\n• የመለያዎን ሚስጥራዊነት የመጠበቅ ኃላፊነት አለብዎት\n• ትክክለኛ እና ሙሉ መረጃ ለማቅረብ ይስማማሉ\n• በመለያዎ ስር ላሉ ሁሉም እንቅስቃሴዎች ብቻዎን ኃላፊ ነዎት\n• የመግቢያ መረጃዎትን ከሌሎች ጋር አያጋሩ",
+  
+  "privacyDataCollection": "4. ግላዊነት እና የመረጃ ስብስብ",
+  "privacyDataCollectionContent": "የኤአይ ምላሾቻችንን ለማሻሻል የውይይት ታሪክዎን እንሰበስባለን እና እናስቀምጣለን። መረጃዎ ተመስጥሯል እና ከሶስተኛ ወገኖች ጋር አይጋራም። በማንኛውም ጊዜ የውይይት ታሪክዎን መሰረዝ ይችላሉ። ለበለጠ ዝርዝር የግላዊነት ፖሊሲያችንን ይመልከቱ።",
+  
+  "acceptableUsePolicy": "5. ተቀባይነት ያለው የአጠቃቀም ፖሊሲ",
+  "acceptableUsePolicyContent": "የሚከተሉትን እንዳታደርጉ ተስማምተዋል:\n• አገልግሎቱን ለህገ-ወጥ ዓላማዎች መጠቀም\n• ሌሎችን ማስፈራራት፣ ማጎሳቆል ወይም መጉዳት\n• የጤና ባለሙያዎችን መምሰል\n• የውሸት ወይም አሳሳች የጤና መረጃ ማጋራት\n• አገልግሎቱን ለመጥለፍ ወይም ለማወክ መሞከር",
+  
+  "intellectualProperty": "6. የአእምሯዊ ንብረት መብት",
+  "intellectualPropertyContent": "ሁሉም የ ጤና አዳም ኤ አይ ይዘቶች፣ ባህሪዎች እና ተግባራት በጤና አዳም ኤ አይ ዲጂታል ስርዓት የተያዙ እና በቅጂመብት፣ የንግድ ምልክት እና ሌሎች የአእምሯዊ ንብረት ህጎች የተጠበቁ ናቸው።",
+  
+  "limitationOfLiability": "7. የህግ ተጠያቂነት ገደብ",
+  "limitationOfLiabilityContent": "ጤና አዳም ኤ አይ እና ገንቢዎቹ አገልግሎቱን በመጠቀምዎ ወይም አለመቻልዎ ምክንያት ለሚደርሱ ቀጥተኛ ያልሆኑ፣ ድንገተኛ፣ ልዩ፣ ተከታይ ወይም ቅጣት ጉዳቶች ተጠያቂ አይሆኑም።",
+  
+  "modificationsToService": "8. የአገልግሎት ማሻሻያዎች",
+  "modificationsToServiceContent": "ያለማስታወቂያ በማንኛውም ጊዜ አገልግሎቱን የመቀየር ወይም የማቋረጥ መብቱ የተጠበቀ ነው። እንዲሁም እነዚህን የአገልግሎት ውሎች በየጊዜው ማዘመን እንችላለን። አገልግሎቱን መጠቀምዎን መቀጠል የዘመኑ ውሎች ተቀባይነት እንዳገኙ ያሳያል።",
+  
+  "termination": "9. መቋረጥ",
+  "terminationContent": "እነዚህን የአገልግሎት ውሎች ለሚጥስ ወይም ሌላ ጎጂ ባህሪ መለያዎን ያለቅድመ ማስጠንቀቂያ ሊያቋርጥ ወይም ሊያግድ እንችላለን።",
+  
+  "contactInformation": "10. የእውቂያ መረጃ",
+  "contactInformationContent": "ስለእነዚህ የአገልግሎት ውሎች ጥያቄ ካለዎት እባክዎን በዚህ አድራሻ ያግኙን:\n📧 legal@tenaadam.com\n📍 ጅማ , ኢትዮጵያ",
+  
+  "lastUpdated": "የተሻሻለው: ሜይ 2026"
+}

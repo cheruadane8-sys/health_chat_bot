@@ -1,0 +1,128 @@
+{
+  "appName": "TENA ADAM AI",
+  "healthConnect": "TENA ADAM AI",
+  "welcomeToAI": "TENA ADAM AI'tti baga nagaan dhufte",
+  "typeMessage": "Haasa'a haaraa eegaluuf ergaa barreessi",
+  "selectTopic": "Ergaa barreessi ykn mojiʼoolota irratti mata duree filadhu",
+  "modules": "MOJIʼOOLOTA",
+  "emailAddress": "TEESSOO IIMEELII",
+  "enterEmail": "Teessoo iimeelii keessan barreessa",
+  "password": "JECHA IQQUU",
+  "enterPassword": "Jecha iqquu keessan barreessa",
+  "login": "Seeni",
+  "createAccount": "Akaawuntii Uumi",
+  "fullName": "MAAQAA GUUTUU",
+  "enterFullName": "Maqaa guutuu keessan barreessa",
+  "confirmPassword": "JECHA IQQUU Mirkaneessi",
+  "confirmYourPassword": "Jecha iqquu keessan mirkaneessi",
+  "createPassword": "Jecha iqquu uumi (xiqqaa 6 arfii)",
+  "register": "Galmeessi",
+  "alreadyHaveAccount": "Akaawuntii qabduu? Seeni",
+  "copyright": "© 2026 TENAADAM DIGITAL SYSTEM. MIRGAAN HUNDAA EGGEFAMEERA.",
+  "preferences": "PREFERENCEWWAN",
+  "support": "DEEGGARSAA",
+  "language": "Afaan",
+  "helpAndSupport": "Gargaarsa & Deeggarsa",
+  "termsOfService": "Seeronni Tajaajilaa",
+  "logout": "Baasi",
+  "appVersion": "VERSHINIIN APP",
+  "selectLanguage": "AFAA'N FILADHU",
+  "englishLanguage": "Ingiliffa",
+  "amharicLanguage": "Amariffa",
+  "afaanOromooLanguage": "Afaan Oromoo",
+  "settings": "Qindaa'ina",
+  "close": "Cufi",
+  
+  "familyHealth": "Fayyaa Maatii",
+  "familyHealthDesc": "Maatii fayyaan qabu uummanna badhaadhaa kan uumuudha.",
+  "healthEducation": "Barnoota Fayyaa",
+  "healthEducationDesc": "Beekumsi boru fayyaa ta'eef tarkaanfi duraa dha.",
+  "hygieneSanitation": "Qulqullina & Sanitaashinii",
+  "hygieneSanitationDesc": "Qulqullinni fayyaa keenya eegdu gaachana dha.",
+  "diseasePrevention": "Dhibee Ittisu",
+  "diseasePreventionDesc": "Dhibee ittisuun wal'aansu caala.",
+  "packages": "Paakeejiiwwan",
+  "startChat": "Naa wajji haasa'uu eegali",
+  "typeClinicalQuery": "Gaaffii kilinikaal barreessi...",
+  "newChat": "Haasa'a Haaraa",
+  "noConversations": "Haasa'oonni amma illee hin jiran",
+  "startNewChat": "Eegaluuf haasa'a haaraa eegali",
+  "deleteConversation": "Haasa'a Haftee",
+  "deleteConfirm": "Haasa'a kana hafechuu barbaadda mirkaneeffatteettaa? Tarkaanfi kun deebifamuu hin danda'u.",
+  "cancel": "Hafeeffadhu",
+  "delete": "Hafeeffadhu",
+  "conversationDeleted": "Haasa'n milkaa'inaan hafeesa",
+  
+  "familyHealthPackages": "Paakeejiiwwan Fayyaa Maatii",
+  "healthEducationPackages": "Paakeejiiwwan Barnoota Fayyaa",
+  "hygienePackages": "Paakeejiiwwan Qulqullina & Sanitaashinii",
+  "diseasePackages": "Paakeejiiwwan Dhibee Ittisu",
+  
+  "maternalChildHealth": "Fayyaa Haadhaa fi Da'imsaa",
+  "familyPlanning": "Karoora Maatii",
+  "immunization": "Talaallii",
+  "nutritionGuidance": "Qajeelfama Nyaata",
+  "adolescentReproductiveHealth": "Fayyaa Ummata Dargaggeessa",
+  
+  "healthCommunication": "Waliin Galummaa Fayyaa",
+  "diseaseAwareness": "Hubannoo Dhibee",
+  "preventionStrategies": "Karoora Ittisu",
+  "communicationHealth": "Fayyaa Waliin Galummaa",
+  "healthPromotion": "Fooyyessuu Fayyaa",
+  
+  "safeExcretaDisposal": "Gatuu Koraa Nageenyaa",
+  "wasteManagement": "Hojiif Buna",
+  "waterSupplySafety": "Nageenya Karshii Bishaanii",
+  "foodHygiene": "Qulqullina Nyaataa",
+  "personalHygiene": "Qulqullina Dhuunfaa",
+  
+  "hivAidsPrevention": "HIV/AIDS Ittisu",
+  "tuberculosisControl": "TB Toʼannoo",
+  "malariaManagement": "Hojiif Busaa",
+  "firstAidEmergency": "Gargaarsa Duraa fi Yaaddoo",
+  "infectiousDiseases": "Dhibee Cimdii",
+  
+  "contactUs": "Nu Qunnamuu",
+  "contactUsContent": "📧 Iimeelii: support@tenaadam.com\n📍 Teessoo: jimma, Itoophiyaa",
+  
+  "faq": "Gaaffiileen Yeroo Baay'ee Gaafataman",
+  "faqContent": "❓ Akaawuntii akkamitti uumuu danda'a?\n   • \"Akaawuntii Uumi\" kan irratti cuqaasi\n   • Maqaa keessan guutuu, iimeelii, jecha iqquu guutaa\n   • Xumuruuf galmeessi irratti cuqaasi\n\n❓ AI wajjin haasa'uu akkamitti eegaluu danda'a?\n   • Jijjiirama gadiitii gara AI Chatii dhaqi\n   • Gaaffii fayyaa keessan bakka barressaatti barreessa\n   • Deebisni akka argamuuf ergi irratti cuqaasi\n\n❓ Mojiʼoolota fayyaa akkamitti filachuu danda'a?\n   • Jijjiirama gadiitii gara Mojiʼoolotaa dhaqi\n   • Kaardii mojiʼoola irratti cuqaasi\n   • Caalaatti beekuuf paakeejii filadhu\n\n❓ Afaan akkamitti jijjiiruu danda'a?\n   • Qindaa'ina (Settings) dhaqi\n   • Afaan isin filattan filadhu\n   • App'in ofuma isaatii oomisha",
+  
+  "reportIssue": "Rakkoo Gabaasa",
+  "reportIssueContent": "Yoo rakkoo teknikaalaa isin mudate:\n\n• Suuraa rakkoo sanaa fudhadhu\n• Rakkoo kana gad fageessaan ibsaa\n• Gabaasaa: support@tenaadam.com\n• Gareen keenya sa'aatii 24 keessatti deebisa",
+  
+  "sendFeedback": "Yaada Ergaa",
+  "sendFeedbackContent": "Yaada keessan ni jaallanna! TENA ADAM AI fooyyessuuf nu gargaaraa:\n\n• Waayeessa app'ii irratti argitan qoodadhaa\n• Amalawwan ykn fooyyessa haaraa foroo taasisaa\n• Waan wal tamsaasisu ykn dogoggoraa gabaasaa\n• Iimeelii: feedback@tenaadam.com",
+  
+  "acceptanceOfTerms": "1. Seerota Qabuu",
+  "acceptanceOfTermsContent": "TENA ADAM AI'tti fayyadamun, Seerota Tajaajila kanaan wal ta'uu keessan beeksiftu. Yoo seerota kana irratti wal hin taane, tajaajila kana fayyadamuu hin dandeessan.",
+  
+  "medicalDisclaimer": "2. Yaadannoo Qorannoo",
+  "medicalDisclaimerContent": "⚠️ Oduu gaafachisaa: TENA ADAM AI tajaajila gabaaba'a eeyyamma akka qorannoo kennuufi mirga tajaajila fayyaa kennu kan kabajuudha. INNI WAALLAALLA QAALLAMA, YOO NAMNI DORSAA, YKN QORAMA WALIIN WAL GINNI WALIIF QULQULLINA DURA WAALLAALLA QABU QABBATAMA. Waan tokko rakkoo qorannoo waliin walqabatee yoo qabaattan, yeroo mara doktorii ykn maallallaa walqunnamaa fayyaa kennituu gaafadhaa.",
+  
+  "userResponsibilities": "3. Ittigaafatamummaa Fayyadamtootaa",
+  "userResponsibilitiesContent": "• Tajaajila kana fayyadamudhaaf waggaa 13 ykn kana ol ta'uu qabdu\n• Akaawuntii keessan iccitii eegudhaaf ittigaafatamummaa qabdu\n• Odeeffannoo sirrii fi guutuu kennuuf wal taata\n• Akaawuntii keessaniin raawwatama hundaaf ofuma keessan yeroo ittigaafatamtan\n• Odeeffannoo seeni keessanii namoota biroo waliin hin qoodinaa",
+  
+  "privacyDataCollection": "4. Iccitii Fi Walitti Qaba Odeeffannoo",
+  "privacyDataCollectionContent": "Deebisii AI keenya fooyyessuuf haasa'a keessan walitti qabnaa fi kuusna. Odeeffannoon keessan iccitii ta'ee yeroo ijjoomanii, isaan osoo sadaffaa waliin hin qoodne. Yeroo kamiiyyuu haasa'a keessan hafhachuu danddeessitu. Waa'ee akka dabalataa kanaf, wabii iccitii keenyaa ilaali.",
+  
+  "acceptableUsePolicy": "5. Wabii Fayyadamuu Kabajamuu",
+  "acceptableUsePolicyContent": "Ati waan kana hin gootuuf wal taata:\n• Tajaajila akeekkachiisaa seeraan ala ta'uuf hojiin fayyadamuu\n• Namoota biroo goyuu, balleessuu, ykn miidhuu\n• Ogeessa fayyaataa ta'uu fakkeessuu\n• Odeeffannoo fayyaa sobsoomaa ykn balleessaa ta'u qooduu\n• Tajaajila cufuu ykn balleessuuf yaaluu",
+  
+  "intellectualProperty": "6. Mirga Qabeenya Sammuu",
+  "intellectualPropertyContent": "Maalummaan, amalaan, fi hojiinsi TENA ADAM AI kan TENAADAM DIGITAL SYSTEM qabamuufi kopiraayitii, hojiirra oolmaa, fi seera qabeenya sammuu biroo waliin eegeffameera.",
+  
+  "limitationOfLiability": "7. Dhorkama Ittigaafatamummaa",
+  "limitationOfLiabilityContent": "TENA ADAM AI fi ijjoomaan isaa tajaajila hojiirra oolchuu keessaniin ykn yoo hojiirra oolchuu baattaniin sababa ta'e miidhaa alaan, dhiphina, adda, waliin, ykn adabbii irraa kan ga'u ittigaafatamummaa hin qaban.",
+  
+  "modificationsToService": "8. Hojiif Tajaajilaa",
+  "modificationsToServiceContent": "Mirkanaa fi tajaajila kana beeksisaan ala yeroo kamiiyyuu jijjiiruu ykn dhaabuu mirkanneeffanna. Akkasumas seerota tajaajila kana yeroo yeroon oomishuu dandeenya. Tajaajila hojiirra oolchuu ittifufuun seerota ammayyaa waliin wal ta'uu keessan beeksisa.",
+  
+  "termination": "9. Xumuruu",
+  "terminationContent": "Yoo seerota tajaajila kana diigu ykn amala biroo miidhaa qabu agarsiisitan beeksisaan ala akaawuntii keessan dhaabuu ykn dhaabuu akka dandeenyu.",
+  
+  "contactInformation": "10. Odeeffannoo Qunnamaa",
+  "contactInformationContent": "Waa'ee seerota tajaajila kanaa yoo gaaffii qabaattan, naannoo kana nu qunnamaa:\n📧 legal@tenaadam.com\n📍 Finfinnee, Itoophiyaa",
+  
+  "lastUpdated": "Yeroo Dhumaa Fooyyefame: Moo 2026"
+}
