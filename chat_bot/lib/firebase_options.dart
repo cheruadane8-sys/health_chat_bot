@@ -52,7 +52,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-      apiKey: "AIzaSyAhE5iTdU1MflQxb4_M_uHiXJR9EC_mE_I",
+      apiKey: "",
       authDomain: "nanochat.firebaseapp.com",
       projectId: "firebase-nanochat",
       messagingSenderId: '137230848633',
